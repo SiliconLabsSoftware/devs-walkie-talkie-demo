@@ -1,0 +1,140 @@
+/* Project customizations for doxygen 1.14.x HTML output */
+@import url("https://fonts.googleapis.com/css?family=Open+Sans:400,600,700,400italic,600italic,700italic");
+
+html {
+  --page-link-color: #d91e2a;
+  --page-visited-link-color: #d91e2a;
+  --page-external-link-color: #73080f;
+  --title-separator-color: #d91e2a;
+  --nav-border-color: #797777;
+  --nav-breadcrumb-active-bg: #f0f0f0;
+  --nav-breadcrumb-color: #0f0102;
+  --nav-text-normal-color: #0f0102;
+  --nav-menu-active-bg: #797777;
+  --nav-text-active-color: #ffffff;
+  --nav-text-hover-color: #ffffff;
+  --fragment-background-color: #f0f0f0;
+  --fragment-border-color: #797777;
+  --memdef-title-background-color: #dedede;
+  --memdef-proto-background-color: #dedede;
+  --memdef-doc-background-color: #ffffff;
+  --table-header-background-color: #220204;
+  --table-header-foreground-color: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not(.light-mode) {
+    --page-link-color: #f1505b;
+    --page-visited-link-color: #f1505b;
+    --page-external-link-color: #ff8992;
+    --title-separator-color: #d91e2a;
+    --nav-border-color: #4a4a4a;
+    --nav-breadcrumb-active-bg: #2b2b2b;
+    --nav-breadcrumb-color: #f2f2f2;
+    --nav-text-normal-color: #f2f2f2;
+    --nav-menu-active-bg: #d91e2a;
+    --fragment-background-color: #1f1f1f;
+    --fragment-border-color: #555;
+    --memdef-title-background-color: #3a3a3a;
+    --memdef-proto-background-color: #353535;
+    --memdef-doc-background-color: #111;
+  }
+}
+
+body,
+table,
+div,
+p,
+dl {
+  font-family: "Open Sans", sans-serif;
+}
+
+#titlearea {
+  border-bottom: none;
+  min-height: 96px;
+}
+
+#projectname {
+  margin: 0 0 0 10px;
+  padding: 10px 0 10px 170px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 250%;
+  background: url("silicon-labs-logo.png") no-repeat left center;
+  background-size: 150px;
+}
+
+#projectbrief {
+  font-family: "Open Sans", sans-serif;
+  font-size: 120%;
+}
+
+#projectnumber {
+  font-family: "Open Sans", sans-serif;
+  font-size: 60%;
+}
+
+#main-nav {
+  border-bottom: 3px solid #797777;
+}
+
+#main-nav a:hover,
+#main-nav li.current a {
+  background: #d91e2a;
+  color: #fff;
+}
+
+#side-nav {
+  width: 300px;
+}
+
+#doc-content {
+  background: url("gecko.png") no-repeat bottom right;
+}
+
+a:hover {
+  color: #73080f;
+}
+
+div.fragment,
+pre.fragment {
+  border: 1px solid #797777;
+  background-color: #f0f0f0;
+}
+
+table.doxtable td,
+table.doxtable th {
+  border: 1px solid #140102;
+}
+
+dl.note {
+  border-color: #797777;
+}
+
+dl.warning,
+dl.attention {
+  border-color: #d91e2a;
+}
+
+dl.pre,
+dl.post,
+dl.invariant {
+  border-color: #007695;
+}
+
+dl.todo {
+  border-color: #a1b92e;
+}
+
+dl.test {
+  border-color: #0597aa;
+}
+
+dl.bug {
+  border-color: #e27f26;
+}
+
+/* Disable bogus [none] navigation entries if present */
+a[href$="[none]"] {
+  pointer-events: none;
+  cursor: default;
+}

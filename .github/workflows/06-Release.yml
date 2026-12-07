@@ -1,0 +1,34 @@
+name: 06-Release-Creator
+# A release tag starts a build and creates a draft GitHub Release.
+# The draft uses the previous release's notes, or a template for the first release.
+on:
+  push:
+    tags: ["release_v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing release tag to build and package"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  Release:
+    runs-on: ubuntu-24.04
+    env:
+      CURRENT_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ env.CURRENT_TAG }}
+          submodules: true
+          fetch-depth: 0
+
+      - name: Create release
+        uses: SiliconlabsSoftware/devs-release-tool@main
+        with:
+          project-name: kittietalk
+          tag: ${{ env.CURRENT_TAG }}

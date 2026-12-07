@@ -1,0 +1,17 @@
+{
+    "folders": [
+			{
+				"path": "."
+			},
+			{
+				"path": "../../common"
+			},
+			{
+				"path": "../../third_party"
+			},
+			{
+				"path": "../kittietalk-btl"
+			}
+		],
+    "siWorkspaceRoot": "/Users/pakluba/Projects/devs-demo-subghz-audio-transfer/projects/kittietalk"
+}

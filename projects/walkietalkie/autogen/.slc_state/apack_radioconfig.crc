@@ -1,0 +1,24 @@
+{
+  "generatedFiles" : [ "rail_config.c", "rail_config.h", "radioconf_generation_log.json" ],
+  "apackName" : "apack_radioConfig",
+  "equality" : {
+    "sdkId" : "com.silabs.sdk.stack.sisdk:2025.12.1",
+    "generatorIds" : [ "com.silabs.framework.project.makefile", "visual-studio-code", "cmake" ],
+    "fileStates" : {
+      "config/rail/radio_settings.radioconf" : {
+        "hash" : -2053177317,
+        "exists" : true
+      }
+    },
+    "acTrackedFile" : {
+      "apack.info" : {
+        "hash" : -1281438438,
+        "exists" : true
+      }
+    },
+    "generateArgs" : {
+      "partOpn" : "efr32fg25b222f1920im56",
+      "boards" : "brd4001arevA02,brd4270brevA06"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+---
+  Checks:          '*,
+                    -llvm-header-guard,
+                    -llvm-include-order,
+                    -misc-include-cleaner,
+                    -llvmlibc-restrict-system-libc-headers,
+                    -clang-diagnostic-gnu-flexible-array-initializer,
+#                         this is undecided:
+#                   -clang-analyzer-deadcode.DeadStores,
+                    -clang-analyzer-core.FixedAddressDereference,
+                    -performance-no-int-to-ptr,
+                    -cppcoreguidelines-macro-to-enum,
+                    -cppcoreguidelines-init-variables,
+                    -cppcoreguidelines-avoid-non-const-global-variables,
+                    -modernize-macro-to-enum,
+                    -modernize-avoid-c-style-cast,
+                    -bugprone-reserved-identifier,
+                    -bugprone-easily-swappable-parameters,
+                    -bugprone-assignment-in-if-condition,
+                    -bugprone-casting-through-void,
+                    -readability-isolate-declaration,
+                    -readability-identifier-length,
+                    -readability-use-concise-preprocessor-directives,
+                    -readability-implicit-bool-conversion,
+                    -readability-redundant-parentheses,
+                    -cert-dcl37-c,
+                    -cert-dcl51-cpp,
+                    -altera*'
+  CheckOptions:
+    - key:          misc-include-cleaner.IgnoreHeaders
+      value:        cmsis_gcc\.h; cmsis_nvic_virtual\.h; efr32.*\.h; sl_core\.h; sl_cli_types\.h; sl_cli_command\.h; sl_cli_arguments\.h; sl_cli\.h; em_device\.h; em_core\.h; opts\.h
+    - key:          readability-function-cognitive-complexity.Threshold
+      value:        40
+...

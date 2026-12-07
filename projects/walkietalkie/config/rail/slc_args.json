@@ -1,0 +1,6 @@
+{
+  "sdkRoot" : "/Users/pakluba/.silabs/slt/installs/conan/p/simpl1a11563c2e399/p/",
+  "apackRoot" : "/Users/pakluba/.silabs/slt/installs/conan/p/simpl1a11563c2e399/p/radio_config_generator",
+  "partOpn" : "efr32fg25b222f1920im56",
+  "boards" : "brd4001arevA02,brd4270brevA06"
+}

@@ -1,0 +1,10 @@
+CompileFlags:
+  Remove:
+    - -fpredictive-commoning
+    - -fsplit-loops
+    - -fsplit-paths
+    - -ftree-partial-pre
+    - -fira-loop-pressure
+    - -fstdarg-opt
+    - -fno-tree-loop-distribute-patterns
+    - -fvar-tracking-assignments

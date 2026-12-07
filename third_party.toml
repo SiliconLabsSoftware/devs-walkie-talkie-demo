@@ -1,0 +1,289 @@
+# Third-party component inventory. Strict formatting rules.
+#
+# One [[components]] table per component. A different version of the same
+# component is a new table.
+#   name          Name given by the upstream creator. Must equal a
+#                 "### <name>" heading in LICENSE.md, which holds the SPDX
+#                 license and its text. Licenses are never kept here.
+#   version       Exact version, determined in this order:
+#                 1. The upstream release or tag, e.g. "1.6.1".
+#                 2. The full upstream commit hash that the copy matches.
+#                 3. BSI fallback (file modification date): the RFC 3339
+#                    committer date (git %cI) of the commit that added or
+#                    last updated the copy, e.g. "2026-08-25T09:34:00+02:00".
+#   creator       Who created the component, as "Organization: Name <contact>"
+#                 or "Person: Name <contact>". contact is an email address or
+#                 an https URL of the creator or project, e.g.
+#                 "Organization: Arm Limited <https://github.com/ARM-software>".
+#   upstream_url  https URL of the repository the code was taken from.
+#   purl          Optional. Versioned package URL of the upstream tag the copy
+#                 is based on, e.g. "pkg:github/xiph/opus@v1.6.1". Only for a
+#                 tag that exists upstream. If the copy differs from the tag,
+#                 say so in the evidence comment. For a GitHub purl, the SBOM
+#                 source URI points to that tag.
+#   used_by       Project directories under projects/ that build the component.
+#   paths         Repository paths of the component. Each one must exist.
+#   bundled_in    Optional. Name of the component that ships this one, e.g.
+#                 "Simplicity SDK" for a library in an SDK copy. The SBOM
+#                 lists the component inside that one, not directly in the
+#                 firmware. Each project in used_by must use exactly one
+#                 component of that name, with a path that contains a path
+#                 of this component.
+
+[[components]]
+name = "Opus"
+version = "1.6.1"
+creator = "Organization: Xiph.Org Foundation <https://opus-codec.org>"
+upstream_url = "https://github.com/xiph/opus"
+purl = "pkg:github/xiph/opus@v1.6.1"
+used_by = [
+  "kittietalk",
+  "walkietalkie",
+]
+paths = [
+  "third_party/opus-1.6.1",
+  "third_party/include/opus.h",
+  "third_party/include/opus_config.h",
+  "third_party/include/opus_custom.h",
+  "third_party/include/opus_defines.h",
+  "third_party/include/opus_multistream.h",
+  "third_party/include/opus_projection.h",
+  "third_party/include/opus_types.h",
+]
+
+[[components]]
+name = "HxCMod"
+version = "2026-11-16T16:13:16+01:00"
+creator = "Person: Jean-François Del Nero <https://github.com/jfdelnero>"
+upstream_url = "https://github.com/jfdelnero/HxCModPlayer"
+used_by = [
+  "kittietalk",
+  "walkietalkie",
+]
+paths = [
+  "third_party/hxcmod",
+  "third_party/include/hxcmod.h",
+]
+
+
+[[components]]
+name = "Simplicity SDK"
+version = "2025.12.3"
+creator = "Organization: Silicon Laboratories Inc. <https://www.silabs.com>"
+upstream_url = "https://github.com/SiliconLabs/simplicity_sdk"
+used_by = [
+  "kittietalk",
+  "kittietalk-btl",
+]
+paths = [
+  "projects/kittietalk/simplicity_sdk_2025.12.3",
+  "projects/kittietalk-btl/simplicity_sdk_2025.12.3",
+]
+
+[[components]]
+name = "Simplicity SDK"
+version = "2025.12.1"
+creator = "Organization: Silicon Laboratories Inc. <https://www.silabs.com>"
+upstream_url = "https://github.com/SiliconLabs/simplicity_sdk"
+used_by = [
+  "walkietalkie",
+]
+paths = [
+  "projects/walkietalkie/simplicity_sdk_2025.12.1",
+]
+
+[[components]]
+name = "Mbed TLS"
+version = "3.6.4"
+creator = "Organization: The Mbed TLS Contributors <https://github.com/Mbed-TLS>"
+upstream_url = "https://github.com/Mbed-TLS/mbedtls"
+purl = "pkg:github/Mbed-TLS/mbedtls@v3.6.4"
+bundled_in = "Simplicity SDK"
+used_by = [
+  "kittietalk",
+  "kittietalk-btl",
+]
+paths = [
+  "projects/kittietalk/simplicity_sdk_2025.12.3/security_mbedtls_source",
+  "projects/kittietalk-btl/simplicity_sdk_2025.12.3/security_mbedtls_source",
+]
+
+
+[[components]]
+name = "CMSIS-Core"
+version = "5.4"
+creator = "Organization: Arm Limited <https://github.com/ARM-software>"
+upstream_url = "https://github.com/ARM-software/CMSIS_5"
+bundled_in = "Simplicity SDK"
+used_by = [
+  "kittietalk",
+  "kittietalk-btl",
+  "walkietalkie",
+]
+paths = [
+  "projects/kittietalk/simplicity_sdk_2025.12.3/cmsis/Core",
+  "projects/kittietalk-btl/simplicity_sdk_2025.12.3/cmsis/Core",
+  "projects/walkietalkie/simplicity_sdk_2025.12.1/cmsis/Core",
+]
+
+[[components]]
+name = "CMSIS-Core device startup"
+version = "2.1.0"
+creator = "Organization: Arm Limited <https://github.com/ARM-software>"
+upstream_url = "https://github.com/ARM-software/CMSIS_5"
+bundled_in = "Simplicity SDK"
+used_by = [
+  "kittietalk",
+  "kittietalk-btl",
+  "walkietalkie",
+]
+paths = [
+  "projects/kittietalk/simplicity_sdk_2025.12.3/devices/platform/Device/SiliconLabs/EFR32FG28/Source/startup_efr32fg28.c",
+  "projects/kittietalk-btl/simplicity_sdk_2025.12.3/devices/platform/Device/SiliconLabs/EFR32FG28/Source/startup_efr32fg28.c",
+  "projects/walkietalkie/simplicity_sdk_2025.12.1/devices/platform/Device/SiliconLabs/EFR32FG25/Source/startup_efr32fg25.c",
+]
+
+[[components]]
+name = "printf"
+version = "4.0.0"
+creator = "Person: Marco Paland <info@paland.com>"
+upstream_url = "https://github.com/mpaland/printf"
+purl = "pkg:github/mpaland/printf@v4.0.0"
+bundled_in = "Simplicity SDK"
+used_by = [
+  "kittietalk",
+  "walkietalkie",
+]
+paths = [
+  "projects/kittietalk/simplicity_sdk_2025.12.3/printf/printf.c",
+  "projects/kittietalk/simplicity_sdk_2025.12.3/printf/printf.h",
+  "projects/walkietalkie/simplicity_sdk_2025.12.1/printf/printf.c",
+  "projects/walkietalkie/simplicity_sdk_2025.12.1/printf/printf.h",
+]
+
+[[components]]
+name = "Trusted Firmware-M"
+version = "2026-08-24T14:09:07+02:00"
+creator = "Organization: Trusted Firmware <https://www.trustedfirmware.org>"
+upstream_url = "https://git.trustedfirmware.org/TF-M/trusted-firmware-m.git"
+bundled_in = "Simplicity SDK"
+used_by = [
+  "kittietalk-btl",
+]
+paths = [
+  "projects/kittietalk-btl/simplicity_sdk_2025.12.3/security_tfm/lib/fih",
+  "projects/kittietalk-btl/simplicity_sdk_2025.12.3/security_tfm/platform/include",
+]
+
+# Audio provenance: resources/data/license.md; no upstream release/tag recorded.
+# Version: latest committer date of these bundled files (git log -1 --format=%cI).
+[[components]]
+name = "Stardust Jam"
+version = "2026-11-20T16:23:23+01:00"
+creator = "Person: drozerix <https://modarchive.org/module.php?201039>"
+upstream_url = "https://modarchive.org/module.php?201039"
+used_by = ["kittietalk", "walkietalkie"]
+paths = [
+  "resources/data/stardust_jam.mod",
+]
+
+# Audio provenance: resources/data/license.md; no upstream release/tag recorded.
+# Version: latest committer date of these bundled files (git log -1 --format=%cI).
+[[components]]
+name = "global-village-hochdeutsch.wav"
+version = "2026-11-03T12:28:29+01:00"
+creator = "Person: blaukreuz <https://freesound.org/people/blaukreuz/>"
+upstream_url = "https://freesound.org/people/blaukreuz/sounds/165187/"
+used_by = ["kittietalk", "walkietalkie"]
+paths = [
+  "resources/data/mono_12000.raw",
+  "resources/data/mono_12000.raw.cut",
+  "resources/data/mono_16000.raw",
+  "resources/data/mono_16000.raw.cut",
+  "resources/data/mono_24000.raw",
+  "resources/data/mono_24000.raw.cut",
+  "resources/data/mono_48000.raw",
+  "resources/data/mono_48000.raw.cut",
+  "resources/data/mono_8000.raw",
+  "resources/data/mono_8000.raw.cut",
+  "resources/data/stereo_12000.raw",
+  "resources/data/stereo_12000.raw.cut",
+  "resources/data/stereo_16000.raw",
+  "resources/data/stereo_16000.raw.cut",
+  "resources/data/stereo_24000.raw",
+  "resources/data/stereo_24000.raw.cut",
+  "resources/data/stereo_48000.raw",
+  "resources/data/stereo_48000.raw.cut",
+  "resources/data/stereo_8000.raw",
+  "resources/data/stereo_8000.raw.cut",
+]
+
+# Audio provenance: resources/data/license.md; no upstream release/tag recorded.
+# Version: latest committer date of these bundled files (git log -1 --format=%cI).
+# Source excerpt combined with the other listed Freesound sources in both files.
+[[components]]
+name = "Female Bartender"
+version = "2026-11-20T16:23:23+01:00"
+creator = "Person: LadyImperatrix <https://freesound.org/people/LadyImperatrix/>"
+upstream_url = "https://freesound.org/people/LadyImperatrix/sounds/505680/"
+used_by = ["kittietalk", "walkietalkie"]
+paths = [
+  "resources/data/audio_test_hq.opus",
+  "resources/data/audio_test_lq.opus",
+]
+
+# Audio provenance: resources/data/license.md; no upstream release/tag recorded.
+# Version: latest committer date of these bundled files (git log -1 --format=%cI).
+# Source excerpt combined with the other listed Freesound sources in both files.
+[[components]]
+name = "electric_masquerade.wav"
+version = "2026-11-20T16:23:23+01:00"
+creator = "Person: Tim Kahn (tim.kahn) <https://freesound.org/people/tim.kahn/>"
+upstream_url = "https://freesound.org/people/tim.kahn/sounds/72001/"
+used_by = ["kittietalk", "walkietalkie"]
+paths = [
+  "resources/data/audio_test_hq.opus",
+  "resources/data/audio_test_lq.opus",
+]
+
+# Audio provenance: resources/data/license.md; no upstream release/tag recorded.
+# Version: latest committer date of these bundled files (git log -1 --format=%cI).
+# Source excerpt combined with the other listed Freesound sources in both files.
+[[components]]
+name = "Crossing the Bar.wav"
+version = "2026-11-20T16:23:23+01:00"
+creator = "Person: Scott Alan Simpson <https://freesound.org/people/Scott%20Simpson/>"
+upstream_url = "https://freesound.org/people/Scott%20Simpson/sounds/382326/"
+used_by = ["kittietalk", "walkietalkie"]
+paths = [
+  "resources/data/audio_test_hq.opus",
+  "resources/data/audio_test_lq.opus",
+]
+
+# Audio provenance: resources/data/license.md; no upstream release/tag recorded.
+# Version: latest committer date of these bundled files (git log -1 --format=%cI).
+# Source excerpt combined with the other listed Freesound sources in both files.
+[[components]]
+name = "A-Dream-Within-A-Dream.wav"
+version = "2026-11-20T16:23:23+01:00"
+creator = "Person: acclivity <https://freesound.org/people/acclivity/>"
+upstream_url = "https://freesound.org/people/acclivity/sounds/156550/"
+used_by = ["kittietalk", "walkietalkie"]
+paths = [
+  "resources/data/audio_test_hq.opus",
+  "resources/data/audio_test_lq.opus",
+]
+
+# Audio provenance: resources/data/license.md; no upstream release/tag recorded.
+# Version: latest committer date of these bundled files (git log -1 --format=%cI).
+# Source excerpt combined with the other listed Freesound sources in both files.
+[[components]]
+name = "Tidal Pull.wav"
+version = "2026-11-20T16:23:23+01:00"
+creator = "Person: Scott Alan Simpson <https://freesound.org/people/Scott%20Simpson/>"
+upstream_url = "https://freesound.org/people/Scott%20Simpson/sounds/507719/"
+used_by = ["kittietalk", "walkietalkie"]
+paths = [
+  "resources/data/audio_test_hq.opus",
+  "resources/data/audio_test_lq.opus",
+]

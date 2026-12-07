@@ -1,0 +1,14 @@
+{
+    "folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../common"
+		},
+		{
+			"path": "../../third_party"
+		},
+	],
+    "siWorkspaceRoot": "/Users/pakluba/Projects/devs-demo-subghz-audio-transfer/projects/walkietalkie"
+}
