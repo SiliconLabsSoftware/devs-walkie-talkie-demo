@@ -1,0 +1,70 @@
+# Release configuration for devs-release-tool. Strict formatting rules.
+#
+#   source_exclude_paths  Optional list of paths or globs that are left out of
+#                         the source ZIP. A path excludes everything below it.
+#                         Relative, no ".." segment. "release" (the output
+#                         directory) is always excluded. A pattern that matches
+#                         nothing prints a warning.
+#   [[builds]]            One table per firmware build, run in file order.
+#                         At least one is required.
+#     project             Optional name of a directory under projects/
+#                         (letters, numbers, ".", "_", "-"). Make then runs as
+#                         "make -C projects/<project>", otherwise "make" runs in
+#                         the repository root.
+#     [builds.clean]      Optional Make step that runs first.
+#     [builds.build]      Optional Make step that builds the firmware.
+#       target            Non-empty Make target. Default: "clean" for the clean
+#                         step, "all" for the build step.
+#       variables         Table of NAME = "value" passed as NAME=value, in
+#                         table order, after the target. Names are identifiers,
+#                         values must be strings ("4", not 4).
+#     artifact_paths      Required, non-empty list of firmware files or globs.
+#                         Each starts with projects/<project>/, because that
+#                         project names the SBOM, and must match at least one
+#                         file after the build. Files are stored in the bin ZIP
+#                         under their file name. Clashing names get a suffix
+#                         of the folders where they differ. Put it before the
+#                         [builds.*] tables of the same build.
+#   [sbom]                Optional, not used here. Every key is a non-empty
+#                         string and defaults to the Silicon Labs value:
+#     creator_name        "Silicon Laboratories Inc." Creator and supplier of
+#                         the firmware.
+#     creator_url         "https://www.silabs.com" Contact of the creator: an
+#                         https URL or an email address.
+#     namespace           "https://www.silabs.com/spdx" Base of the SBOM
+#                         spdxIds when GITHUB_REPOSITORY is unknown (local
+#                         runs). Absolute https URL, no spaces, query,
+#                         fragment or trailing slash.
+#     firmware_dependency_comment
+#                         Comment on the "contains" relationship of the
+#                         firmware. Default: the Arm GNU Toolchain runtime
+#                         libraries (newlib-nano, libgcc) are not listed yet.
+#     bundle_dependency_comment
+#                         Comment on the "contains" relationship of a component
+#                         that bundles others, such as an SDK. Default: code it
+#                         ships beyond third_party.toml is not analyzed.
+#
+# The two builds below, with no clean or build table, run:
+#   make -C projects/kittietalk clean
+#   make -C projects/kittietalk all
+#   make -C projects/walkietalkie clean
+#   make -C projects/walkietalkie all
+
+source_exclude_paths = [
+  # Version control and CI metadata.
+  ".git",
+  ".github",
+  ".gitmodules",
+  # Instructions for coding agents.
+  "AGENTS.md",
+  "projects/kittietalk/AGENTS.md",
+  "projects/kittietalk-btl/AGENTS.md",
+]
+
+[[builds]]
+project = "kittietalk"
+artifact_paths = ["projects/kittietalk/**/*.s37"]
+
+[[builds]]
+project = "walkietalkie"
+artifact_paths = ["projects/walkietalkie/**/*.s37"]

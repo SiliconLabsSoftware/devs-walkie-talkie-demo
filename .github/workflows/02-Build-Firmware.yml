@@ -1,0 +1,48 @@
+name: 02-Build-Firmware
+on:
+  pull_request:
+    branches:
+      - main
+      - master
+      - develop
+      - "release/**"
+  push:
+    branches:
+      - main
+      - master
+      - develop
+      - "release/**"
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "Git branch to build (empty uses the selected workflow branch)."
+        required: false
+        default: ""
+permissions:
+  contents: read
+jobs:
+  FW_build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          submodules: true
+          ref: ${{ github.event.inputs.branch }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Set up native firmware tools
+        run: bash .github/setup_native_tools.sh
+
+      - name: Build firmware
+        run: make all
+
+      - name: Clean up workspace
+        if: always()
+        run: git clean -ffdx

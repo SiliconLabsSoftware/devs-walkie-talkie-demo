@@ -1,0 +1,3793 @@
+[
+  {
+    "channel_name": "PROTO_2MSK-CH_2MSK_RAW",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 600000
+      },
+      {
+        "name": "IF Frequency",
+        "value": 350000
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "10101010101010101010101010101010"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 600000
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 400000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 400000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -16.04610089789525
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 902899998
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 349988
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 399999.7596155291
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 101890.26594161987
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5094513297080994
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.TRECS_VITERBI"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 600000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 440000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 440000
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 1599999.0384621164
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 11
+      },
+      {
+        "name": "Effective Syncword Length",
+        "value": 16
+      },
+      {
+        "name": "Effective Preamble Length",
+        "value": 32
+      },
+      {
+        "name": "Number of Bits Used from Preamble to Syncword [bits]",
+        "value": 0
+      },
+      {
+        "name": "TRECS syncword timeout [us]",
+        "value": 140.0
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 59.13785413822917
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_2MSK-CH_2MSK_2x_DSSS_8",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [
+      {
+        "type": "warning",
+        "message": [
+          "WARNING: Deviation is not 1/4 of data rate for MSK!"
+        ]
+      }
+    ],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 40
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 1200000
+      },
+      {
+        "name": "IF Frequency",
+        "value": 650000
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "0000000000000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1200000
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 800000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 800000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 649990
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 799999.5192310582
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 201541.18537902832
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5038529634475708
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.TRECS_VITERBI"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1200000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 880000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 880000
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 3199998.0769242328
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 11
+      },
+      {
+        "name": "Effective Syncword Length",
+        "value": 24
+      },
+      {
+        "name": "Effective Preamble Length",
+        "value": 32
+      },
+      {
+        "name": "Number of Bits Used from Preamble to Syncword [bits]",
+        "value": 8
+      },
+      {
+        "name": "TRECS syncword timeout [us]",
+        "value": 80.0
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 31.950337750356574
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_2MSK-CH_2MSK_FEC",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [
+      {
+        "type": "warning",
+        "message": [
+          "WARNING: Deviation is not 1/4 of data rate for MSK!"
+        ]
+      }
+    ],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.ENABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 1200000
+      },
+      {
+        "name": "IF Frequency",
+        "value": 650000
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "10101010101010101010101010101010"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1200000
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 800000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 800000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 649990
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 799999.5192310582
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 201541.18537902832
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5038529634475708
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.TRECS_VITERBI"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1200000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 880000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 880000
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 3199998.0769242328
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 11
+      },
+      {
+        "name": "Effective Syncword Length",
+        "value": 16
+      },
+      {
+        "name": "Effective Preamble Length",
+        "value": 32
+      },
+      {
+        "name": "Number of Bits Used from Preamble to Syncword [bits]",
+        "value": 0
+      },
+      {
+        "name": "TRECS syncword timeout [us]",
+        "value": 70.0
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 31.950337750356574
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_2MSK-CH_2MSK_4x_DSSS_8",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [
+      {
+        "type": "warning",
+        "message": [
+          "WARNING: Deviation is not 1/4 of data rate for MSK!"
+        ]
+      }
+    ],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 40
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 1200000
+      },
+      {
+        "name": "IF Frequency",
+        "value": 650000
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "0000000000000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1200000
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 800000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 800000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 649990
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 799999.5192310582
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 201541.18537902832
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5038529634475708
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.TRECS_VITERBI"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1200000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 880000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 880000
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 3199998.0769242328
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 11
+      },
+      {
+        "name": "Effective Syncword Length",
+        "value": 24
+      },
+      {
+        "name": "Effective Preamble Length",
+        "value": 32
+      },
+      {
+        "name": "Number of Bits Used from Preamble to Syncword [bits]",
+        "value": 8
+      },
+      {
+        "name": "TRECS syncword timeout [us]",
+        "value": 80.0
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 31.950337750356574
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_2MSK-CH_2MSK_4x_DSSS_16",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [
+      {
+        "type": "warning",
+        "message": [
+          "WARNING: Deviation is not 1/4 of data rate for MSK!"
+        ]
+      }
+    ],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 40
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 1200000
+      },
+      {
+        "name": "IF Frequency",
+        "value": 650000
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "0000000000000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1200000
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 800000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 800000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 649990
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 799999.5192310582
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 201541.18537902832
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5038529634475708
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.TRECS_VITERBI"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1200000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 880000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 880000
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 3199998.0769242328
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 11
+      },
+      {
+        "name": "Effective Syncword Length",
+        "value": 24
+      },
+      {
+        "name": "Effective Preamble Length",
+        "value": 32
+      },
+      {
+        "name": "Number of Bits Used from Preamble to Syncword [bits]",
+        "value": 8
+      },
+      {
+        "name": "TRECS syncword timeout [us]",
+        "value": 80.0
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 31.950337750356574
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_2MSK-CH_2MSK_FEC_2x_DSSS_8",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [
+      {
+        "type": "warning",
+        "message": [
+          "WARNING: Deviation is not 1/4 of data rate for MSK!"
+        ]
+      }
+    ],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.ENABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 40
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 1200000
+      },
+      {
+        "name": "IF Frequency",
+        "value": 650000
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "0000000000000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1200000
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 800000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 800000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 649990
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 799999.5192310582
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 201541.18537902832
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5038529634475708
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.TRECS_VITERBI"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1200000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 880000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 880000
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 3199998.0769242328
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 11
+      },
+      {
+        "name": "Effective Syncword Length",
+        "value": 24
+      },
+      {
+        "name": "Effective Preamble Length",
+        "value": 32
+      },
+      {
+        "name": "Number of Bits Used from Preamble to Syncword [bits]",
+        "value": 8
+      },
+      {
+        "name": "TRECS syncword timeout [us]",
+        "value": 80.0
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 31.950337750356574
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_4MSK-CH_4MSK_RAW",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 536116
+      },
+      {
+        "name": "IF Frequency",
+        "value": 318058
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "10101010101010101010101010101010"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 536116
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 200000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 200000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -15.73220112736489
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 902899998
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 318052
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 199999.9248798359
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 49529.075622558594
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.49529075622558594
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 500000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 500000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 536116
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 7.000000000000001
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 1399999.4741588512
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 7
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 98.51285634260418
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_4MSK-CH_4MSK_2x_DSSS_8",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 40
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 1036128
+      },
+      {
+        "name": "IF Frequency",
+        "value": 568064
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "0000000000000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1036128
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 400000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 400000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 568040
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 399999.63942340197
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 101890.26594161987
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5094513297080994
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1000000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 1000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 1036128
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 7.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 2799997.4759638137
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 7
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 51.72714988642629
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_4MSK-CH_4MSK_FEC",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.ENABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 1036128
+      },
+      {
+        "name": "IF Frequency",
+        "value": 568064
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "10101010101010101010101010101010"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1036128
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 400000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 400000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 568040
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 399999.63942340197
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 101890.26594161987
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5094513297080994
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1000000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 1000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 1036128
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 7.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 2799997.4759638137
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 7
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 51.72714988642629
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_4MSK-CH_4MSK_4x_DSSS_8",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 40
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 1036128
+      },
+      {
+        "name": "IF Frequency",
+        "value": 568064
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "0000000000000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1036128
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 400000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 400000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 568040
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 399999.63942340197
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 101890.26594161987
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5094513297080994
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1000000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 1000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 1036128
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 7.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 2799997.4759638137
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 7
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 51.72714988642629
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_4MSK-CH_4MSK_4x_DSSS_16",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 40
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 1036128
+      },
+      {
+        "name": "IF Frequency",
+        "value": 568064
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "0000000000000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1036128
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 400000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 400000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 568040
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 399999.63942340197
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 101890.26594161987
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5094513297080994
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1000000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 1000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 1036128
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 7.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 2799997.4759638137
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 7
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 51.72714988642629
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_4MSK-CH_4MSK_FEC_2x_DSSS_8",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.ENABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 40
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 1036128
+      },
+      {
+        "name": "IF Frequency",
+        "value": 568064
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "0000000000000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1036128
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 400000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 400000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 568040
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 399999.63942340197
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 101890.26594161987
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.5
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.5094513297080994
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1000000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 1000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 1036128
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 7.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 2799997.4759638137
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 7
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 51.72714988642629
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_OQPSK-CH_OQPSK_RAW",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 536116
+      },
+      {
+        "name": "IF Frequency",
+        "value": 318058
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "10101010101010101010101010101010"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "1111011010001101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 536115
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 400000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 400000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -16.04610089789525
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 902899998
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 318052
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 400000.300480995
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 0.0
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 400000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 500000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 536115
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.999999999999999
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 2000001.5024049748
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 55.51278164724359
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_OQPSK-CH_OQPSK_4x_DSSS_8",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 2036152
+      },
+      {
+        "name": "IF Frequency",
+        "value": 1118076
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "00000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "11100101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903799976
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 1118055
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 1600001.20192398
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 0.0
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1600000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 2000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.999999999999999
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 8000006.009619899
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 16.887810539340947
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_OQPSK-CH_OQPSK_4x_DSSS_16",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 2036152
+      },
+      {
+        "name": "IF Frequency",
+        "value": 1118076
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "00000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "11100101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903799976
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 1118055
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 1600001.20192398
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 0.0
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1600000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 2000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.999999999999999
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 8000006.009619899
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 16.887810539340947
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_OQPSK-CH_OQPSK_FEC_2x_DSSS_8",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.ENABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 2036152
+      },
+      {
+        "name": "IF Frequency",
+        "value": 1118076
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "00000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "11100101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903799976
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 1118055
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 1600001.20192398
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 0.0
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1600000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 2000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.999999999999999
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 8000006.009619899
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 16.887810539340947
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_OQPSK-CH_OQPSK_8x_DSSS_8",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 2036152
+      },
+      {
+        "name": "IF Frequency",
+        "value": 1118076
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "00000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "11100101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903799976
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 1118055
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 1600001.20192398
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 0.0
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1600000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 2000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.999999999999999
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 8000006.009619899
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 16.887810539340947
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_OQPSK-CH_OQPSK_8x_DSSS_16",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 2036152
+      },
+      {
+        "name": "IF Frequency",
+        "value": 1118076
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "00000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "11100101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903799976
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 1118055
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 1600001.20192398
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 0.0
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1600000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 2000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.999999999999999
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 8000006.009619899
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 16.887810539340947
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_OQPSK-CH_OQPSK_8x_DSSS_32",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.DISABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 2036152
+      },
+      {
+        "name": "IF Frequency",
+        "value": 1118076
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "00000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "11100101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903799976
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 1118055
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 1600001.20192398
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 0.0
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1600000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 2000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.999999999999999
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 8000006.009619899
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 16.887810539340947
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_OQPSK-CH_OQPSK_FEC_4x_DSSS_8",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.ENABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 2036152
+      },
+      {
+        "name": "IF Frequency",
+        "value": 1118076
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "00000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "11100101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903799976
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 1118055
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 1600001.20192398
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 0.0
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1600000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 2000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.999999999999999
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 8000006.009619899
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 16.887810539340947
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_OQPSK-CH_OQPSK_FEC_4x_DSSS_16",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Enable FEC",
+        "value": "FECTxEnableEnum.ENABLED"
+      },
+      {
+        "name": "Skip 2nd antenna check with phase demod antenna diversity",
+        "value": "Skip2AntModeEnum.NOSKIP2ANT"
+      },
+      {
+        "name": "Preamble Detection Length",
+        "value": 32
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "Fast preamble detect",
+        "value": "FastDetectEnum.DISABLED"
+      },
+      {
+        "name": "Acquisition Channel Bandwidth",
+        "value": 2036152
+      },
+      {
+        "name": "IF Frequency",
+        "value": 1118076
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "ETSI Category 1 Compatibility",
+        "value": "etsi_cat1_compatible.Normal"
+      },
+      {
+        "name": "Antenna diversity mode",
+        "value": "AntDivModeEnum.DISABLE"
+      },
+      {
+        "name": "Diversity Select-Best repeat",
+        "value": "AntDivRepeatDisModeEnum.REPEATFIRST"
+      },
+      {
+        "name": "Byte position of dynamic length byte",
+        "value": 0
+      },
+      {
+        "name": "Length of the First Word",
+        "value": 8
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "00000000000000000000000000000000"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "11100101"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 1600000.0
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903799976
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 1118055
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 1600001.20192398
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 0.0
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.LEGACY"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1600000
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 2000000
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 10
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 2036152
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 4.999999999999999
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 8000006.009619899
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 16.887810539340947
+      }
+    ]
+  },
+  {
+    "channel_name": "PROTO_OFDM_OPT1-CH_OFDM_OPT1",
+    "result_code": "0",
+    "error_message": "",
+    "logs": [],
+    "cfg_logs": [
+      {
+        "name": "Base Channel Frequency",
+        "value": 903200000
+      },
+      {
+        "name": "Channel Spacing",
+        "value": 1200000
+      },
+      {
+        "name": "RF Frequency Planning Band",
+        "value": "FpllBandEnum.BAND_9xx"
+      },
+      {
+        "name": "Actual TX Baudrate [baud]",
+        "value": 1333335.4677472794
+      },
+      {
+        "name": "Calculated RSSI Offset [dB]",
+        "value": -14.0
+      },
+      {
+        "name": "Preamble Binary Pattern",
+        "value": "01"
+      },
+      {
+        "name": "Syncword Binary Pattern",
+        "value": "0101011001111000"
+      },
+      {
+        "name": "Pre Signal Lock RX Bandwidth [Hz]",
+        "value": 1203125
+      },
+      {
+        "name": "Desired Bitrate [bps]",
+        "value": 1333333.3333333333
+      },
+      {
+        "name": "Actual Carrier Frequency [Hz]",
+        "value": 903199999
+      },
+      {
+        "name": "Actual Intermediate Frequency [Hz]",
+        "value": 599977
+      },
+      {
+        "name": "Synthesizer Resolution [Hz]",
+        "value": 24.7955322265625
+      },
+      {
+        "name": "Synthesizer RX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Synthesizer TX Tuning Step Size [Hz]",
+        "value": 49.591064453125
+      },
+      {
+        "name": "Actual RX Baudrate [baud]",
+        "value": 1333333.3333333333
+      },
+      {
+        "name": "Actual Deviation [Hz]",
+        "value": 0.0
+      },
+      {
+        "name": "Target Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Actual Modulation Index",
+        "value": 0.0
+      },
+      {
+        "name": "Selected Demodulator",
+        "value": "DemodSelectEnum.SOFT_DEMOD"
+      },
+      {
+        "name": "Carson Bandwidth [Hz]",
+        "value": 1333333
+      },
+      {
+        "name": "Theoretical Required Demodulator Bandwidth [Hz]",
+        "value": 1203125
+      },
+      {
+        "name": "RX Crystal Accuracy [ppm]",
+        "value": 0
+      },
+      {
+        "name": "TX Crystal Accuracy [ppm]",
+        "value": 0
+      },
+      {
+        "name": "Post Signal Lock RX Bandwidth [Hz]",
+        "value": 1203125
+      },
+      {
+        "name": "RSSI Measurement Period",
+        "value": 3
+      },
+      {
+        "name": "Actual Demodulator Oversampling Rate",
+        "value": 2.0
+      },
+      {
+        "name": "Raw Data Sampling Rate [sps]",
+        "value": 5333333.333333333
+      },
+      {
+        "name": "Signal Propagation Delay [symbol]",
+        "value": 7
+      },
+      {
+        "name": "Injection Side",
+        "value": "LoInjectionSideEnum.HIGH_SIDE"
+      },
+      {
+        "name": "RSSI Update Period [symbol]",
+        "value": 8
+      },
+      {
+        "name": "RSSI Access Time After RX Start [us]",
+        "value": 24.137820586666667
+      }
+    ]
+  }
+]

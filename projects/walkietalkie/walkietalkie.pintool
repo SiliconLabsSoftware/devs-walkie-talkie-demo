@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="ASCII"?>
+<device:XMLDevice xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:device="http://www.silabs.com/ss/hwconfig/document/device.ecore" name="pin_tool.EFR32FG25B222F1920IM56" partId="mcu.arm.efr32.fg25.efr32fg25b222f1920im56" contextId="com.silabs.sdk.stack.sisdk:2025.12.1._2133717590563987569">
+  <mode name="DefaultMode">
+    <property object="DefaultMode" propertyId="mode.diagramLocation" value="100, 100"/>
+    <property object="EUSART0" propertyId="ABModule.selectedRequirement" value="eusart%T%SL_IOSTREAM_EUSART_VCOM%T%sl_iostream_eusart_vcom_config.h"/>
+    <property object="EUSART0" propertyId="ABPeripheral.included" value="true"/>
+    <property object="GPIO" propertyId="ABModule.selectedRequirement" value="gpio%T%SL_DEBUG%T%sl_debug_swo_config.h"/>
+    <property object="GPIO" propertyId="ABPeripheral.included" value="true"/>
+    <property object="I2C0" propertyId="ABModule.selectedRequirement" value="i2c%T%SL_I2CSPM_INST%T%sl_i2cspm_inst_config.h"/>
+    <property object="I2C0" propertyId="ABPeripheral.included" value="true"/>
+    <property object="PA00" propertyId="pin.name" value="RADIO_ACTIVE"/>
+    <property object="PA03" propertyId="pin.name" value="RX_TIMDET"/>
+    <property object="PA04" propertyId="pin.name" value="TX_CALL"/>
+    <property object="PA04" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PA05" propertyId="pin.name" value="I2S_MCLK"/>
+    <property object="PA06" propertyId="pin.name" value="I2S_BCLK"/>
+    <property object="PA07" propertyId="pin.name" value="I2S_LRCLK"/>
+    <property object="PA10" propertyId="pin.name" value="RX_COMPLETE"/>
+    <property object="PA10" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PA11" propertyId="pin.name" value="ENABLE_VCOM"/>
+    <property object="PA11" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PB00" propertyId="ABModule.selectedRequirement" value="gpio%T%SL_SIMPLE_BUTTON_BTN0%T%sl_simple_button_btn0_config.h"/>
+    <property object="PB00" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PB02" propertyId="pin.name" value="CODEC_SCL"/>
+    <property object="PB03" propertyId="pin.name" value="CODEC_SDA"/>
+    <property object="PB04" propertyId="pin.name" value="RX_PREDET"/>
+    <property object="PB05" propertyId="pin.name" value="ENABLE_DISPLAY"/>
+    <property object="PB05" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PC00" propertyId="pin.name" value="I2S_SDI"/>
+    <property object="PC01" propertyId="pin.name" value="I2S_SDO"/>
+    <property object="PC02" propertyId="pin.name" value="SPI2S_GUARD"/>
+    <property object="PC04" propertyId="pin.name" value="TX_COMPLETE"/>
+    <property object="PC04" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PC05" propertyId="pin.name" value="RX_ACTIVE"/>
+    <property object="PC06" propertyId="pin.name" value="LED0"/>
+    <property object="PC06" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PC07" propertyId="pin.name" value="LED1"/>
+    <property object="PC07" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PC08" propertyId="pin.name" value="TX_ACTIVE"/>
+    <property object="PD03" propertyId="pin.name" value="TX_SYNCSENT"/>
+    <property object="PD04" propertyId="pin.name" value="RX_FRAMEDET"/>
+    <property object="PORTIO" propertyId="portio.cmu.location.clkout2" value="3"/>
+    <property object="PORTIO" propertyId="portio.eusart0.enable.rx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.eusart0.enable.tx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.eusart0.location.rx" value="9"/>
+    <property object="PORTIO" propertyId="portio.eusart0.location.tx" value="8"/>
+    <property object="PORTIO" propertyId="portio.eusart1.enable.rx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.eusart1.enable.tx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.eusart1.location.rx" value="33"/>
+    <property object="PORTIO" propertyId="portio.eusart1.location.tx" value="32"/>
+    <property object="PORTIO" propertyId="portio.gpio.enable.swv" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.i2c0.enable.scl" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.i2c0.enable.sda" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.i2c0.location.scl" value="18"/>
+    <property object="PORTIO" propertyId="portio.i2c0.location.sda" value="19"/>
+    <property object="PORTIO" propertyId="portio.prs.enable.asynch1" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.prs.enable.asynch10" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.prs.enable.asynch11" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.prs.enable.asynch4" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.prs.enable.asynch5" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.prs.enable.asynch8" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.prs.enable.asynch9" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.prs.location.asynch0" value="4"/>
+    <property object="PORTIO" propertyId="portio.prs.location.asynch1" value="3"/>
+    <property object="PORTIO" propertyId="portio.prs.location.asynch10" value="51"/>
+    <property object="PORTIO" propertyId="portio.prs.location.asynch11" value="52"/>
+    <property object="PORTIO" propertyId="portio.prs.location.asynch5" value="20"/>
+    <property object="PORTIO" propertyId="portio.prs.location.asynch6" value="36"/>
+    <property object="PORTIO" propertyId="portio.prs.location.asynch8" value="37"/>
+    <property object="PORTIO" propertyId="portio.prs.location.asynch9" value="40"/>
+    <property object="PORTIO" propertyId="portio.pti.location.dframe" value="52"/>
+    <property object="PORTIO" propertyId="portio.pti.location.dout" value="51"/>
+    <property object="PORTIO" propertyId="portio.timer2.enable.cc0" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.timer2.location.cc0" value="5"/>
+    <property object="PORTIO" propertyId="portio.timer4.enable.cc0" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.timer4.location.cc0" value="6"/>
+    <property object="PORTIO" propertyId="portio.timer5.enable.cc2" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.timer5.location.cc0" value="36"/>
+    <property object="PORTIO" propertyId="portio.timer5.location.cc2" value="34"/>
+    <property object="PORTIO" propertyId="portio.timer6.enable.cc0" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.timer6.location.cc0" value="7"/>
+    <property object="PTI" propertyId="ABModule.selectedRequirement" value="pti%T%SL_RAIL_UTIL_PTI%T%sl_rail_util_pti_config.h"/>
+    <property object="PTI" propertyId="ABPeripheral.included" value="true"/>
+  </mode>
+  <modeTransition>
+    <property object="RESET &#x2192; DefaultMode" propertyId="modeTransition.source" value="RESET"/>
+    <property object="RESET &#x2192; DefaultMode" propertyId="modeTransition.target" value="DefaultMode"/>
+  </modeTransition>
+</device:XMLDevice>

@@ -1,0 +1,16 @@
+base_dir = "../../resources/data"
+
+[resources]
+mod_file = "stardust_jam.mod"
+audio_test_hq = "audio_test_hq.opus"
+audio_test_lq = "audio_test_lq.opus"
+mono_8000 = "mono_8000.raw.cut"
+mono_12000 = "mono_12000.raw.cut"
+mono_16000 = "mono_16000.raw.cut"
+mono_24000 = "mono_24000.raw.cut"
+mono_48000 = "mono_48000.raw.cut"
+stereo_8000 = "stereo_8000.raw.cut"
+stereo_12000 = "stereo_12000.raw.cut"
+stereo_16000 = "stereo_16000.raw.cut"
+stereo_24000 = "stereo_24000.raw.cut"
+stereo_48000 = "stereo_48000.raw.cut"
